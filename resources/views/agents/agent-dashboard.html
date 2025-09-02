@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NURTW</title>
+    <!-- CSS LINK -->
+     <link rel="stylesheet" href="dashboard1.css">
+    <!-- Bootstrap Icons -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+     <!-- bootstrap -->
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+</head>
+<body>
+    <!-- side bar -->
+    <div class="wrapper">
+        <aside id="sidebar">
+            <div class="d-flex">
+                <button id="toggle-btn" type="button">
+                    <i class="bi bi-grid"></i>
+                </button>
+                <div class="sidebar-logo">
+                    <a href="#">NURTW</a>
+                </div>
+            </div>
+            <!-- sidebar list -->
+            <ul class="sidebar-nav">
+
+                <li class="sidebar-item">
+                    <a href="register-driver.html" class="sidebar-link">
+                        <i class="bi bi-car-front"></i>
+                        <span>Register Driver</span>
+                    </a>
+                </li>
+                <li class="sidebar-item">
+                    <a href="drivers-list.html" class="sidebar-link">
+                        <i class="bi bi-card-list"></i>
+                        <span>My Drivers list</span>
+                    </a>
+                </li>
+                  <li class="sidebar-item">
+                    <a href="#" class="sidebar-link">
+                        <i class="bi bi-clipboard-data"></i>
+                        <span>Analytics & Reports</span>
+                    </a>
+                </li>
+                 <li class="sidebar-item">
+                    <a href="#" class="sidebar-link">
+                        <i class="bi bi-gear"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+            </ul>
+            <!-- logout -->
+             <div class="sidebar-footer">
+                <a href="#" class="sidebar-link">
+                    <i class="bi bi-box-arrow-left"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+        <!-- right side content -->
+        <div class="main">
+            <!-- top navbar -->
+            <nav class="navbar navbar-expand px-4 py-3 ">
+                <form action="#" class="d-none d-sm-inline-block">
+                    <div class="input-group input-group-navbar">
+                        <input type="text" class="form-control border-0 rounded-0" placeholder="Search">
+                        <button class="btn border-0 rounded-0" type="button">
+                            Search
+                        </button>
+                    </div>
+                </form>
+                <div class="navbar-collapse collapse">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item dropdown">
+                            <a href="#" data-bs-toggle="dropdown" class="nav-icon pe-md-0">
+                                <img src="/images/account.png" class="avatar img-fluid" alt="">
+                            </a>
+                            <div class="dropdown-menu dropdown-menu-end rounded">
+                                <a href="agents-profile.html" class="dropdown-item">
+                                    <i class="bi bi-stopwatch"></i>
+                                    <span>View Profile</span>
+                                </a>
+                                <a href="#" class="dropdown-item">
+                                    <i class="bi bi-gear"></i>
+                                    <span>Change Password</span>
+                                </a>
+                                <div class="dropdown-divider"></div>
+                                <a href="#" class="dropdown-item">
+                                    <i class="bi bi-stopwatch"></i>
+                                    <span>settigs</span>
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+            <!-- main content -->
+             <main class="content px-3 py-4">
+                <div class="container-fluid">
+                    <div class="mb-3">
+                        <h3 class="fw-bold fs-4 mb-3">Agent Dashboard</h3>
+                        <!-- rows -->
+                        <div class="row">
+                            <div class="col-12 col-md-4 ">
+                                <div class="card border-0">
+                                    <div class="card-body py-4">
+                                        <h5 class="mb-2 fw-bold">
+                                            Members Progress
+                                        </h5>
+                                        <p class="mb-2 fw-bold">
+                                            72,540
+                                        </p>
+                                        <div class="mb-0">
+                                            <span class="badge text-success me-2">
+                                                +9.0%
+                                            </span>
+                                            <span class=" fw-bold">
+                                                Since Last Month
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 ">
+                                <div class="card  border-0">
+                                    <div class="card-body py-4">
+                                        <h5 class="mb-2 fw-bold">
+                                            Members Progress
+                                        </h5>
+                                        <p class="mb-2 fw-bold">
+                                            72,540
+                                        </p>
+                                        <div class="mb-0">
+                                            <span class="badge text-success me-2">
+                                                +9.0%
+                                            </span>
+                                            <span class="fw-bold">
+                                                Since Last Month
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 ">
+                                <div class="card border-0">
+                                    <div class="card-body py-4">
+                                        <h5 class="mb-2 fw-bold">
+                                            Members Progress
+                                        </h5>
+                                        <p class="mb-2 fw-bold">
+                                            72,540
+                                        </p>
+                                        <div class="mb-0">
+                                            <span class="badge text-success me-2">
+                                                +9.0%
+                                            </span>
+                                            <span class="fw-bold">
+                                                Since Last Month
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <h3 class="fw-bold fs-4 my-3">Driver Registration Overview
+                        </h3>
+                        <!-- Graph/Chart Placeholder -->
+                     <div class="row g-4">
+                      <!-- <h5 class="mb-3">Driver Registration Overview</h5> -->
+                     <div class="col-md-6">
+                        <div class="card p-3">
+                            <h5>Drivers Performance</h5>
+                            <canvas id="performanceChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Drivers Payment Trend -->
+    <div class="col-md-6">
+      <div class="card p-3">
+        <h5>Drivers Payment Trend</h5>
+        <canvas id="paymentTrendChart"></canvas>
+      </div>
+    </div>
+
+    <!-- Most Paid Driver -->
+    <!-- <div class="col-md-6">
+      <div class="card p-3">
+        <h5>Top 5 Paid Drivers</h5>
+        <canvas id="topDriversChart"></canvas>
+      </div>
+    </div> -->
+                      </div>
+                    </div>
+                </div>
+             </main>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- javascript -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="dashboard.js"></script>
+    <script>
+        const paymentTrendChart = new Chart(document.getElementById('paymentTrendChart'), {
+    type: 'line',
+    data: {
+      labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+      datasets: [{
+        label: '₦ Payments',
+        data: [30000, 45000, 40000, 60000, 70000, 65000],
+        borderColor: '#198754',
+        tension: 0.4,
+        fill: false
+      }]
+    },
+    options: { responsive: true }
+  });
+
+const topDriversChart = new Chart(document.getElementById('topDriversChart'), {
+    type: 'bar',
+    data: {
+      labels: ['John', 'Bala', 'Ngozi', 'Ayo', 'Fatima'],
+      datasets: [{
+        label: '₦ Total Paid',
+        data: [90000, 85000, 82000, 78000, 77000],
+        backgroundColor: '#28a745'
+      }]
+    }
+  });
+          const performanceChart = new Chart(document.getElementById  ('performanceChart'), {
+    type: 'radar',
+    data: {
+      labels: ['Timeliness', 'Cleanliness', 'Complaints', 'Safety', 'Compliance'],
+      datasets: [{
+        label: 'Performance Score',
+        data: [80, 90, 70, 85, 75],
+        backgroundColor: 'rgba(40,167,69,0.4)',
+        borderColor: '#198754',
+        pointBackgroundColor: '#198754'
+      }]
+    }
+  });
+    </script>
+</body>
+</html>
