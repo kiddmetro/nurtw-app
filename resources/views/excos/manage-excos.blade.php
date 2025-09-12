@@ -3,9 +3,6 @@
         <div class="mb-3">
             <div class="d-flex justify-content-between align-items-center mb-3">
                 <h3 class="fw-bold fs-4 mb-3">All Excos</h3>
-                <a href="{{ route('excos.create-excos') }}" class="btn" style="background-color: #19762d; color:white;">
-                    Add New Exco
-                </a>
             </div>
 
             <div class="row">
@@ -17,7 +14,9 @@
                                 <th scope="col">Exco Name</th>
                                 <th scope="col">Phone</th>
                                 <th scope="col">Photo</th>
+                                @if(auth()->user()->role === 'superadmin' || auth()->user()->role === 'admin')
                                 <th scope="col">Actions</th>
+                                @endif
                             </tr>
                         </thead>
                         <tbody>
@@ -33,8 +32,8 @@
                                             <img src="{{ asset('images/placeholder.png') }}" alt="Photo" width="200" class="rounded-circle border border-success" alt="Driver Photo">
                                          @endif
                                     </td>
+                                    @if(in_array(auth()->user()->role, ['superadmin', 'admin']))
                                     <td>
-                                        @if(in_array(auth()->user()->role, ['superadmin', 'admin']))
                                          <a href="{{ route('excos.edit-exco', $exco->id) }}" class="action-btn text-decoration-none ">
                                                     <i class="bi bi-pencil edit-icon"></i>
                                                 </a>
@@ -46,8 +45,9 @@
                                                     <i class="bi bi-trash delete-icon"></i>
                                                 </button>
                                             </form>
-                                        @endif
                                     </td>
+                                    @endif
+
 
                                 </tr>
                             @empty

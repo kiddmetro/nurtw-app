@@ -7,56 +7,68 @@
 
             <!-- rows -->
           <div class="row">
-    <!-- Card: Number of Agents -->
-    <div class="col-12 col-md-3">
-        <div class="card border-0 members">
-            <div class="card-body py-4">
-                <h5 class="mb-2 fw-bold">Number of Agents</h5>
-                <p class="mb-2 fw-bold">
-                    {{ $agentsCount }}
-                </p>
-            </div>
-        </div>
-    </div>
+                <!-- Card: Number of Agents -->
+                <div class="col-12 col-md-3">
+                    <div class="card border-0 members">
+                        <div class="card-body py-4">
+                            <h5 class="mb-2 fw-bold">Number of Agents</h5>
+                            <p class="mb-2 fw-bold">
+                                {{ $agentsCount }}
+                            </p>
+                        </div>
+                    </div>
+                </div>
 
-    <!-- Card: Number of Excos -->
-    <div class="col-12 col-md-3">
-        <div class="card border-0 members">
-            <div class="card-body py-4">
-                <h5 class="mb-2 fw-bold">Number of Excos</h5>
-                <p class="mb-2 fw-bold">
-                    {{ $excosCount }}
-                </p>
-            </div>
-        </div>
-    </div>
+                <!-- Card: Number of Excos -->
+                <div class="col-12 col-md-3">
+                    <div class="card border-0 members">
+                        <div class="card-body py-4">
+                            <h5 class="mb-2 fw-bold">Number of Excos</h5>
+                            <p class="mb-2 fw-bold">
+                                {{ $excosCount }}
+                            </p>
+                        </div>
+                    </div>
+                </div>
 
-    <!-- Card: Number of Drivers -->
-    <div class="col-12 col-md-3">
-        <div class="card border-0 members">
-            <div class="card-body py-4">
-                <h5 class="mb-2 fw-bold">Number of Drivers</h5>
-                <p class="mb-2 fw-bold">
-                    {{ $driversCount }}
-                </p>
-            </div>
-        </div>
-    </div>
+                <!-- Card: Number of Drivers -->
+                <div class="col-12 col-md-3">
+                    <div class="card border-0 members">
+                        <div class="card-body py-4">
+                            <h5 class="mb-2 fw-bold">Number of Drivers</h5>
+                            <p class="mb-2 fw-bold">
+                                {{ $driversCount }}
+                            </p>
+                        </div>
+                    </div>
+                </div>
 
-    <!-- Card: Number of Admins (Only for Super Admin) -->
-    @if(auth()->user()->role === 'super_admin')
-    <div class="col-12 col-md-3">
-        <div class="card border-0 members">
-            <div class="card-body py-4">
-                <h5 class="mb-2 fw-bold">Number of Admins</h5>
-                <p class="mb-2 fw-bold">
-                    {{ $adminsCount }}
-                </p>
+                 <!-- Card: Number of Tricycle Riders -->
+                <div class="col-12 col-md-3">
+                    <div class="card border-0 members">
+                        <div class="card-body py-4">
+                            <h5 class="mb-2 fw-bold">Number of Tricycle Riders</h5>
+                            <p class="mb-2 fw-bold">
+                                10
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card: Number of Admins (Only for Super Admin) -->
+                @if(auth()->user()->role === 'superadmin')
+                <div class="col-12 col-md-3">
+                    <div class="card border-0 members">
+                        <div class="card-body py-4">
+                            <h5 class="mb-2 fw-bold">Number of Admins</h5>
+                            <p class="mb-2 fw-bold">
+                                {{ $adminsCount }}
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                @endif
             </div>
-        </div>
-    </div>
-    @endif
-</div>
 
             <h3 class="fw-bold fs-4 my-3">Driver Registration Overview
             </h3>

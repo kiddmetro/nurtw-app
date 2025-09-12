@@ -5,7 +5,7 @@
             <i class="bi bi-grid"></i>
         </button>
         <div class="sidebar-logo">
-            <a href="#">NURTW</a>
+            <a href="#">ROAD-T</a>
         </div>
     </div>
 
@@ -46,14 +46,11 @@
                 <li class="sidebar-item">
                     <a href="{{ route('users.manage-user') }}" class="sidebar-link">All Users</a>
                 </li>
-                <li class="sidebar-item">
-                    <a href="{{ route('users.create-user') }}" class="sidebar-link">Create Users</a>
-                </li>
             </ul>
         </li>
         @endif
 
-        @if(auth()->user()->role === 'superadmin' || auth()->user()->role === 'admin' || auth()->user()->role === 'excos')
+        @if(auth()->user()->role === 'superadmin' || auth()->user()->role === 'admin')
         <li class="sidebar-item">
             <a href="#" class="sidebar-link collapsed has-dropdown" data-bs-toggle="collapse"
                 data-bs-target="#excosMenu" aria-expanded="false" aria-controls="excosMenu">
@@ -66,6 +63,21 @@
                 </li>
                 <li class="sidebar-item">
                     <a href="{{ route('excos.create-excos') }}" class="sidebar-link">Create Excos</a>
+                </li>
+            </ul>
+        </li>
+        @endif
+
+        @if(auth()->user()->role === 'excos')
+         <li class="sidebar-item">
+            <a href="#" class="sidebar-link collapsed has-dropdown" data-bs-toggle="collapse"
+                data-bs-target="#excosMenu" aria-expanded="false" aria-controls="excosMenu">
+                <i class="bi bi-building"></i>
+                <span>Excos</span>
+            </a>
+            <ul id="excosMenu" class="sidebar-dropdown list-unstyled collapse" data-bs-parent="#sidebar">
+                <li class="sidebar-item">
+                    <a href="{{ route('excos.manage-excos') }}" class="sidebar-link">All Excos</a>
                 </li>
             </ul>
         </li>

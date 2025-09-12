@@ -42,19 +42,37 @@
                     </select>
                 </div>
                 
-                 <div class="col-md-6">
+                <div class="col-md-6">
                     <label for="state" class="form-label">State</label>
-                    <input type="text" name="state" class="form-control" id="state" 
-                    placeholder="State" value="{{ old('state') }}" required>
+                    <select class="form-select" id="state" name="state" required>
+                        <option value="">-- Select State --</option>
+                         <option value="Lagos" {{ old('state') == 'Lagos' ? 'selected' : '' }}>Lagos</option>
+                         <option value="Abuja" {{ old('state') == 'Abuja' ? 'selected' : '' }}>Abuja</option>
+                         <option value="Nasarawa" {{ old('state') == 'Nasarawa' ? 'selected' : '' }}>Nasarawa</option>
+                         <option value="Port Harcout" {{ old('state') == 'Port Harcout' ? 'selected' : '' }}>Port Harcout</option>
+                         <option value="Kano" {{ old('state') == 'Kano' ? 'selected' : '' }}>Kano</option>
+                    </select>
                 </div>
                 
             </div>
 
             <div class="row mb-3">
-                 <div class="col-md-6">
+               
+
+               
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
                     <label for="lga" class="form-label">LGA</label>
-                    <input type="text" name="lga" class="form-control" id="lga" 
-                    placeholder="Lga" value="{{ old('lga') }}" required>
+                    <select class="form-select" id="lga" name="lga" required>
+                        <option value="">-- Select LGA --</option>
+                         <option value="Wuse" {{ old('state') == 'Wuse' ? 'selected' : '' }}>Wuse</option>
+                         <option value="Garki" {{ old('state') == 'Garki' ? 'selected' : '' }}>Garki</option>
+                         <option value="Karu" {{ old('state') == 'Karu' ? 'selected' : '' }}>Karu</option>
+                         <option value="Lokoja" {{ old('state') == 'Lokoja' ? 'selected' : '' }}>Lokoja</option>
+                         <option value="Auta" {{ old('state') == 'Auta' ? 'selected' : '' }}>Auta</option>
+                    </select>
                 </div>
 
                  <div class="col-md-6">

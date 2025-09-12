@@ -4,9 +4,11 @@
         <div class="mb-3">
             <div class="d-flex justify-content-between align-items-center mb-3">
                 <h3 class="fw-bold fs-4 mb-3">Manage Admin</h3>
+                 @if(auth()->user()->role === 'superadmin')
                 <a href="{{ route('users.create-user') }}" class="btn" style="background-color: #19762d; color:white;">
                     Add New Admin
                 </a>
+                @endif
             </div>
 
             <div class="row">

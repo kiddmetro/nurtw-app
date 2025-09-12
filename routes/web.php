@@ -40,8 +40,8 @@ Route::middleware(['mustBeLoggedIn', 'nocache'])->prefix('dashboard')->group(fun
         Route::get('/users', [UserController::class, 'manageUsers'])->name('users.manage-user');
     });
 
-    // Create User - only superadmin & admin
-    Route::middleware('checkRolePrivilege:superadmin|admin')->group(function () {
+    // Create User - only superadmin 
+    Route::middleware('checkRolePrivilege:superadmin')->group(function () {
         Route::get('/users/create', [UserController::class, 'create'])->name('users.create-user');
         Route::post('/users', [UserController::class, 'store'])->name('users.store');
     });
@@ -53,10 +53,21 @@ Route::middleware(['mustBeLoggedIn', 'nocache'])->prefix('dashboard')->group(fun
         Route::post('/excos', [ExcoController::class, 'storeExco'])->name('excos.store-excos');
     });
 
+    // Manage Excos - only for excos
+    Route::middleware('checkRolePrivilege:superadmin|admin|excos')->group(function () {
+        Route::get('/excos', [ExcoController::class, 'manageExcos'])->name('excos.manage-excos');
+    });
+
     Route::middleware(['checkRolePrivilege:superadmin|admin'])->group(function () {
     Route::get('/agents', [AgentController::class, 'manageAgents'])->name('agents.manage-agents');
     Route::get('/agents/create', [AgentController::class, 'createAgent'])->name('agents.create-agent');
     Route::post('/agents', [AgentController::class, 'storeAgent'])->name('agents.store-agent');
+    });
+
+     // Editing Admins and Superadmins 
+    Route::middleware('checkRolePrivilege:superadmin')->group(function () {
+        Route::get('/users/{id}/edit', [UserController::class, 'edit'])->name('users.edit-user');
+        Route::put('/users/{id}', [UserController::class, 'update'])->name('users.update');
     });
 
     // Deleting For Admins
@@ -72,17 +83,10 @@ Route::middleware(['mustBeLoggedIn', 'nocache'])->prefix('dashboard')->group(fun
         Route::delete('/agents/{id}', [AgentController::class, 'destroy'])->name('agents.destroy');
     });
 
-    // Editing Admins and Superadmins 
-    Route::middleware('checkRolePrivilege:superadmin')->group(function () {
-        Route::get('/users/{id}/edit', [UserController::class, 'edit'])->name('users.edit-user');
-        Route::put('/users/{id}', [UserController::class, 'update'])->name('users.update');
-    });
-
-
     Route::middleware('checkRolePrivilege:superadmin|admin')->group(function () {
        // Editing Agents
         Route::get('/agents/{id}/edit', [AgentController::class, 'edit'])->name('agents.edit-agent');
-        // web.php
+        // Update Agent
         Route::put('/agents/{user}/update', [AgentController::class, 'updateAgent'])->name('agents.update');
 
 
